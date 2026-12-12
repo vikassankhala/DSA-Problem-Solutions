@@ -7,6 +7,7 @@ My Java solutions for LeetCode and GeeksforGeeks problems.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0148-sort-list](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -22,6 +23,7 @@ My Java solutions for LeetCode and GeeksforGeeks problems.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
 |  |
@@ -34,6 +36,7 @@ My Java solutions for LeetCode and GeeksforGeeks problems.
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -43,4 +46,12 @@ My Java solutions for LeetCode and GeeksforGeeks problems.
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0493-reverse-pairs) |
+## Two Pointers
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0148-sort-list) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/vikassankhala/DSA-Problem-Solutions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
